@@ -1,6 +1,6 @@
 {
   "name": "@iqkv/docintelligence-mc-ingest-tagvenue-scraper",
-  "version": "0.1.0",
+  "version": "0.0.0",
   "private": true,
   "description": "Tagvenue.com venue and room listing scraper. Produces canonical master venue-compatible JSON for ingestion into the Shortlisty Intelligence venue registry.",
   "license": "SEE LICENSE IN LICENSE",
@@ -43,10 +43,9 @@
     "cz-conventional-changelog": "^6.1.3",
     "husky": "9.1.7",
     "lint-staged": "^17.7.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "prettier-plugin-packagejson": "^3.1.0",
     "release-it": "^21.2.0",
     "sort-package-json": "^4.1.0",
     "typescript": "^5.9.3"
